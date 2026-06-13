@@ -1,0 +1,3 @@
+[formatting]
+trailing_newline = false
+reorder_keys = true

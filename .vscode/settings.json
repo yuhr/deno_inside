@@ -1,0 +1,30 @@
+{
+	"editor.formatOnSave": true,
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit"
+	},
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"files.removeFinalNewlines": true,
+	"files.associations": {
+		".*rc": "json",
+		".eslintrc": "jsonc"
+	},
+	"js/ts.tsdk.path": "node_modules/typescript/lib",
+	"deno.enable": true,
+	"deno.lint": false,
+	"[rust]": {
+		"editor.defaultFormatter": "rust-lang.rust-analyzer"
+	},
+	"[glsl]": {
+		"editor.defaultFormatter": "raczzalan.webgl-glsl-editor"
+	},
+	"[toml]": {
+		"editor.defaultFormatter": "panekj.even-betterer-toml"
+	},
+	"rust-analyzer.rustfmt.rangeFormatting.enable": true,
+	"rust-analyzer.imports.granularity.enforce": true,
+	"rust-analyzer.imports.granularity.group": "item",
+	"rust-analyzer.imports.prefix": "crate",
+	"rust-analyzer.imports.group.enable": false,
+	"rust-analyzer.cargo.targetDir": "target/analyzer"
+}

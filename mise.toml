@@ -1,0 +1,9 @@
+[tools]
+deno               = "2.8.1"
+nodejs             = "24.4.1"
+rust               = "1.96.0"
+just               = "1.51.0"
+"cargo:cargo-watch"  = "8.5.3"
+"cargo:cargo-edit"   = "0.13.6"
+"cargo:cargo-expand" = "1.0.113"
+node = "26.3.0"

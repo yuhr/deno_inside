@@ -1,0 +1,12 @@
+[package]
+edition = "2024"
+name = "basic"
+version = "0.0.0"
+
+[dependencies]
+deno_inside = { path = "../../" }
+tokio = { version = "1.52.3", features = ["full"] }
+
+[[bin]]
+name = "basic"
+path = "test.rs"

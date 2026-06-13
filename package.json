@@ -1,0 +1,18 @@
+{
+	"private": true,
+	"devDependencies": {
+		"@typescript-eslint/eslint-plugin": "^7.5.0",
+		"@typescript-eslint/parser": "^7.5.0",
+		"eclint": "^2.8.1",
+		"eslint": "^8.57.0",
+		"eslint-config-prettier": "^9.1.0",
+		"eslint-plugin-consistent-default-export-name": "^0.0.15",
+		"eslint-plugin-import": "^2.29.1",
+		"eslint-plugin-prefer-arrow-functions": "^3.3.2",
+		"eslint-plugin-unused-imports": "^3.1.0",
+		"lint-staged": "^15.2.2",
+		"prettier": "npm:@yuhr/prettier@^3.1.1",
+		"typescript": "^5.4.4"
+	},
+	"packageManager": "pnpm@9.10.0+sha256.355a8ab8dbb6ad41befbef39bc4fd6b5df85e12761d2724bd01f13e878de4b13"
+}
