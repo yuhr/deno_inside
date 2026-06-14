@@ -19,3 +19,9 @@ test *ARGS:
 
 build:
 	cargo build
+
+bump *ARGS:
+	cargo release --workspace --no-tag --no-push --no-publish $(convco version --bump) {{ARGS}}
+
+release *ARGS:
+	cargo release --workspace --sign-tag {{ARGS}}
